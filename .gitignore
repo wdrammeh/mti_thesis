@@ -1,0 +1,82 @@
+# ---------- Secrets (never commit) ----------
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+hf_token*
+kaggle.json
+.huggingface/
+token.txt
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# ---------- Jupyter / Colab ----------
+.ipynb_checkpoints/
+.virtual_documents/
+# Colab and Kaggle working folders
+sample_data/
+/content/
+/kaggle/
+
+# ---------- Model weights, adapters, indexes (large, regenerable) ----------
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+adapters/
+checkpoints/
+lora_out/
+outputs_model/
+runs/
+wandb/
+*.faiss
+*.index
+faiss_index/
+chroma/
+chroma_db/
+
+# ---------- Downloaded data and caches (regenerable from the sources) ----------
+data/raw/
+data/cache/
+.cache/
+hf_cache/
+datasets_cache/
+*.arrow
+*.parquet
+!pilot/**/*.parquet
+
+# ---------- Archives and large artefacts ----------
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# ---------- Editor and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.log
+!pilot/**/*.log
+
+# ---------- Keep: pilot notebooks and result files ----------
+# Notebooks, CSV/JSON results and split-ID files are intentionally NOT ignored,
+# so everything under pilot/ (notebooks, results, split identifiers) can be committed.

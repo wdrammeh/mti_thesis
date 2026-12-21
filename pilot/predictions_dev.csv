@@ -1,0 +1,151 @@
+pubid,question,label,base_closed_book,oracle_context,rag_top3,ft_knowledge_closed_book,majority_class
+25150098,Can common carotid intima media thickness serve as an indicator of both cardiovascular phenotype and risk among black Africans?,yes,maybe,yes,yes,yes,yes
+11334578,Is there awareness of pharmaceutical expenditure in the reformed primary care system?,no,maybe,maybe,maybe,yes,yes
+24336869,Can routinely collected ambulance data about assaults contribute to reduction in community violence?,maybe,maybe,maybe,maybe,yes,yes
+11888773,Stage I non-small cell lung carcinoma: really an early stage?,no,yes,yes,maybe,no,yes
+24577079,Does strategy training reduce age-related deficits in working memory?,no,maybe,maybe,maybe,yes,yes
+18388848,Does having a regular primary care clinician improve quality of preventive care for young children?,yes,yes,maybe,maybe,yes,yes
+23792130,Can magnetic resonance-ultrasound fusion biopsy improve cancer detection in enlarged prostates?,yes,maybe,yes,yes,yes,yes
+10354335,Can medical students contribute to quality assurance programmes in day surgery?,yes,yes,yes,yes,yes,yes
+19419587,Sternal plating for primary and secondary sternal closure; can it improve sternal stability?,yes,maybe,yes,yes,yes,yes
+18928979,Can myometrial electrical activity identify patients in preterm labor?,yes,maybe,yes,yes,yes,yes
+17335331,"Diagnostic characteristics of child bipolar I disorder: does the ""Treatment of Early Age Mania (team)"" sample generalize?",yes,maybe,maybe,maybe,yes,yes
+26134053,Outcome Feedback within Emergency Medicine Training Programs: An Opportunity to Apply the Theory of Deliberate Practice?,maybe,maybe,maybe,maybe,yes,yes
+12090319,Is there a need for pelvic CT scan in cases of renal cell carcinoma?,no,maybe,maybe,maybe,yes,yes
+12947068,Do older men benefit from curative therapy of localized prostate cancer?,yes,maybe,maybe,maybe,yes,yes
+22365295,Totally implantable venous access device placement by interventional radiologists: are prophylactic antibiotics necessary?,no,maybe,maybe,maybe,no,yes
+14978612,Does positron emission tomography change management in primary rectal cancer?,yes,maybe,yes,yes,yes,yes
+26298839,Is Acupuncture Efficacious for Treating Phonotraumatic Vocal Pathologies?,yes,maybe,maybe,maybe,yes,yes
+24614789,Is lumbar drainage of postoperative cerebrospinal fluid fistula after spine surgery effective?,yes,maybe,yes,yes,yes,yes
+24614851,Prognostic factors for cervical spondylotic amyotrophy: are signs of spinal cord involvement associated with the neurological prognosis?,yes,maybe,yes,yes,yes,yes
+12068831,Do nontriploid partial hydatidiform moles exist?,no,yes,maybe,maybe,yes,yes
+17032327,Do supervised colorectal trainees differ from consultants in terms of quality of TME surgery?,no,maybe,no,maybe,yes,yes
+16713745,Do cytokine concentrations in pancreatic juice predict the presence of pancreatic diseases?,yes,maybe,yes,maybe,yes,yes
+8910148,Transesophageal echocardiographic assessment of left ventricular function in brain-dead patients: are marginally acceptable hearts suitable for transplantation?,yes,maybe,maybe,maybe,yes,yes
+25488308,Can bone thickness and inter-radicular space affect miniscrew placement in posterior mandibular sites?,no,yes,yes,yes,yes,yes
+15879722,Is cytokeratin immunoreactivity useful in the diagnosis of short-segment Barrett's oesophagus in Korea?,yes,maybe,yes,yes,yes,yes
+21593045,Do women with ovaries of polycystic morphology without any other features of PCOS benefit from short-term metformin co-treatment during IVF?,no,maybe,no,no,yes,yes
+23422012,Is vancomycin MIC creep a worldwide phenomenon?,no,maybe,maybe,maybe,yes,yes
+12612531,Fragility of the esophageal mucosa: a pathognomonic endoscopic sign of primary eosinophilic esophagitis?,yes,maybe,yes,yes,no,yes
+17062225,Thoracic and thoracoabdominal aneurysm repair: is reimplantation of spinal cord arteries a waste of time?,yes,maybe,maybe,maybe,no,yes
+18158048,Histologic evaluation of the testicular remnant associated with the vanishing testes syndrome: is surgical management necessary?,yes,maybe,maybe,maybe,no,yes
+15223725,Does blood pressure change in treated hypertensive patients depending on whether it is measured by a physician or a nurse?,yes,maybe,yes,yes,yes,yes
+23495128,The colour of pain: can patients use colour to describe osteoarthritis pain?,yes,maybe,maybe,yes,yes,yes
+12377809,Is anorectal endosonography valuable in dyschesia?,yes,maybe,yes,yes,yes,yes
+22504515,Endovenous laser ablation in the treatment of small saphenous varicose veins: does site of access influence early outcomes?,no,maybe,maybe,yes,yes,yes
+20571467,Is it appropriate to implant kidneys from elderly donors in young recipients?,yes,maybe,maybe,maybe,yes,yes
+23048048,Risky sexual behavior among college students With ADHD: is the mother-child relationship protective?,yes,maybe,yes,yes,yes,yes
+22768311,Is human cytomegalovirus infection associated with hypertension?,no,maybe,maybe,yes,yes,yes
+16097998,Is coeliac disease screening in risk groups justified?,yes,yes,maybe,maybe,yes,yes
+16968183,Is laparoscopic cholecystectomy safe and acceptable as a day case procedure?,yes,yes,yes,yes,yes,yes
+24340838,Do ventricular arrhythmias in athletes subside over time?,yes,maybe,maybe,maybe,no,yes
+19854401,Attaining negative margins in breast-conservation operations: is there a consensus among breast surgeons?,no,maybe,no,no,yes,yes
+14612308,Can PRISM predict length of PICU stay?,no,maybe,maybe,maybe,yes,yes
+21845457,Outcomes of severely injured adult trauma patients in an Australian health service: does trauma center level make a difference?,yes,maybe,yes,yes,yes,yes
+25475395,Is there a correlation between androgens and sexual desire in women?,yes,maybe,yes,yes,yes,yes
+12121321,Do mossy fibers release GABA?,yes,no,yes,yes,yes,yes
+19520213,Are UK radiologists satisfied with the training and support received in suspected child abuse?,no,maybe,maybe,maybe,yes,yes
+17621202,Does shaving the incision site increase the infection rate after spinal surgery?,maybe,maybe,no,yes,no,yes
+10411439,Lloyd-Davies position with Trendelenburg--a disaster waiting to happen?,yes,maybe,maybe,maybe,yes,yes
+10749257,Has the mammography quality standards act affected the mammography quality in North Carolina?,yes,maybe,yes,yes,yes,yes
+24625433,Are high flow nasal cannulae noisier than bubble CPAP for preterm infants?,no,maybe,no,maybe,yes,yes
+20605051,Does case-mix based reimbursement stimulate the development of process-oriented care delivery?,yes,maybe,maybe,maybe,yes,yes
+19711462,Standardizing care in medical oncology: are Web-based systems the answer?,maybe,maybe,maybe,maybe,yes,yes
+7547656,Does continuous intravenous infusion of low-concentration epinephrine impair uterine blood flow in pregnant ewes?,no,maybe,no,no,yes,yes
+17276182,Stretch-sensitive KCNQ1 mutation A link between genetic and environmental factors in the pathogenesis of atrial fibrillation?,yes,maybe,maybe,maybe,yes,yes
+28143468,Are performance measurement systems useful?,yes,yes,yes,yes,yes,yes
+8916748,Do socioeconomic differences in mortality persist after retirement?,yes,yes,yes,maybe,yes,yes
+15112004,Are WHO/UNAIDS/UNICEF-recommended replacement milks for infants of HIV-infected mothers appropriate in the South African context?,no,maybe,maybe,maybe,yes,yes
+11978239,Do primary care physicians underprescribe antibiotics for peptic ulcer disease?,yes,maybe,yes,yes,yes,yes
+19757704,Is Chaalia/Pan Masala harmful for health?,yes,yes,yes,yes,yes,yes
+17179167,Human papillomavirus and pterygium. Is the virus a risk factor?,maybe,maybe,maybe,maybe,yes,yes
+19198736,Is being small for gestational age a risk factor for retinopathy of prematurity?,no,yes,maybe,maybe,yes,yes
+25156467,Should early extubation be the goal for children after congenital cardiac surgery?,yes,maybe,yes,yes,no,yes
+20337202,Continuation of pregnancy after antenatal corticosteroid administration: opportunity for rescue?,maybe,maybe,maybe,maybe,yes,yes
+9003088,Immunohistochemical assessment of steroid hormone receptors in tissues of the anal canal. Implications for anal incontinence?,yes,maybe,maybe,maybe,yes,yes
+12790890,Is the cell death in mesial temporal sclerosis apoptotic?,maybe,maybe,maybe,maybe,no,yes
+24449622,Is there a relationship between serum paraoxonase level and epicardial fat tissue thickness?,no,maybe,maybe,maybe,yes,yes
+25571931,Do elderly patients call 911 when presented with clinical scenarios suggestive of acute stroke?,maybe,maybe,maybe,maybe,yes,yes
+12769830,Should tumor depth be included in prognostication of soft tissue sarcoma?,no,maybe,maybe,maybe,yes,yes
+24061619,Location and number of sutures placed for hiatal hernia repair during laparoscopic adjustable gastric banding: does it matter?,no,maybe,maybe,maybe,yes,yes
+24315783,Aripiprazole: a new risk factor for pathological gambling?,yes,maybe,maybe,maybe,yes,yes
+18403945,Does laparoscopic antireflux surgery improve quality of life in patients whose gastro-oesophageal reflux disease is well controlled with medical therapy?,yes,maybe,yes,yes,yes,yes
+15939071,High cumulative insulin exposure: a risk factor of atherosclerosis in type 1 diabetes?,yes,yes,yes,yes,yes,yes
+16392897,BCRABL transcript detection by quantitative real-time PCR : are correlated results possible from homebrew assays?,maybe,maybe,maybe,maybe,no,yes
+27491658,Can predilatation in transcatheter aortic valve implantation be omitted?,yes,maybe,maybe,maybe,yes,yes
+23002947,Does feeding tube insertion and its timing improve survival?,no,maybe,maybe,maybe,yes,yes
+27217036,"Neoadjuvant Imatinib in Locally Advanced Gastrointestinal stromal Tumours, Will Kit Mutation Analysis Be a Pathfinder?",yes,maybe,maybe,maybe,yes,yes
+9745063,Is laparoscopic sonography a reliable and sensitive procedure for staging colorectal cancer?,yes,maybe,maybe,maybe,yes,yes
+15125825,Starting insulin in type 2 diabetes: continue oral hypoglycemic agents?,yes,maybe,maybe,maybe,no,yes
+24019262,Does high blood pressure reduce the risk of chronic low back pain?,yes,maybe,maybe,maybe,no,yes
+2224269,Should general practitioners call patients by their first names?,yes,maybe,maybe,maybe,yes,yes
+28707539,Visceral adipose tissue area measurement at a single level: can it represent visceral adipose tissue volume?,yes,maybe,maybe,maybe,yes,yes
+21823940,Department of Transportation vs self-reported data on motor vehicle collisions and driving convictions for stroke survivors: do they agree?,no,maybe,maybe,maybe,yes,yes
+23810330,Is intraoperative neuromonitoring associated with better functional outcome in patients undergoing open TME?,yes,maybe,yes,yes,yes,yes
+19398929,Can the growth rate of a gallbladder polyp predict a neoplastic polyp?,no,maybe,maybe,maybe,yes,yes
+17329379,Are the GFRUP's recommendations for withholding or withdrawing treatments in critically ill children applicable?,yes,maybe,maybe,maybe,yes,yes
+24487044,Pharmacologic regimens for knee osteoarthritis prevention: can they be cost-effective?,yes,maybe,maybe,maybe,yes,yes
+25251991,Emergency double-balloon enteroscopy combined with real-time viewing of capsule endoscopy: a feasible combined approach in acute overt-obscure gastrointestinal bleeding?,yes,maybe,yes,yes,yes,yes
+23072266,Has the use of complementary and alternative medicine therapies by U.S. adults with chronic disease-related functional limitations changed from 2002 to 2007?,yes,maybe,yes,yes,yes,yes
+24519615,Does patella position influence ligament balancing in total knee arthroplasty?,yes,maybe,yes,yes,yes,yes
+11567820,Does increased nerve length within the treatment volume improve trigeminal neuralgia radiosurgery?,no,maybe,maybe,maybe,yes,yes
+8985020,Does induction chemotherapy have a role in the management of nasopharyngeal carcinoma?,yes,yes,yes,yes,yes,yes
+22902073,Estimated fetal weight by ultrasound: a modifiable risk factor for cesarean delivery?,yes,maybe,yes,yes,yes,yes
+25070942,Can mass drug administration lead to the sustainable control of schistosomiasis?,no,maybe,maybe,maybe,yes,yes
+18784527,Can mandibular depiction be improved by changing the thickness of double-oblique computed tomography images?,no,maybe,yes,yes,yes,yes
+19237087,Are many colorectal cancers due to missed adenomas?,no,yes,maybe,maybe,yes,yes
+12626177,Can the Internet be used to improve sexual health awareness in web-wise young people?,maybe,yes,yes,yes,yes,yes
+25394614,Does timing of initial surfactant treatment make a difference in rates of chronic lung disease or mortality in premature infants?,maybe,yes,yes,yes,yes,yes
+27338535,Do risk calculators accurately predict surgical site occurrences?,no,maybe,maybe,maybe,yes,yes
+17008699,Do patients with localized prostate cancer treatment really want more aggressive treatment?,no,maybe,no,maybe,no,yes
+9722752,Does bone anchor fixation improve the outcome of percutaneous bladder neck suspension in female stress urinary incontinence?,yes,maybe,maybe,maybe,yes,yes
+15841770,Do inhaled steroids differ from cromones in terms of hospital admission rates for asthma in children?,yes,maybe,yes,yes,yes,yes
+12913878,Locoregional opening of the rodent blood-brain barrier for paclitaxel using Nd:YAG laser-induced thermo therapy: a new concept of adjuvant glioma therapy?,yes,maybe,yes,yes,yes,yes
+9347843,"Laparoscopic-assisted ileocolic resections in patients with Crohn's disease: are abscesses, phlegmons, or recurrent disease contraindications?",no,maybe,maybe,maybe,no,yes
+11601252,Is endothelin-1 an aggravating factor in the development of acute pancreatitis?,yes,maybe,yes,maybe,yes,yes
+10490564,Hypotension in patients with coronary disease: can profound hypotensive events cause myocardial ischaemic events?,yes,yes,yes,yes,yes,yes
+11034241,Is routine intraoperative frozen-section examination of sentinel lymph nodes in breast cancer worthwhile?,maybe,maybe,maybe,maybe,no,yes
+11481172,Does the manic/mixed episode distinction in bipolar disorder patients run true over time?,yes,maybe,yes,maybe,no,yes
+24748473,Are there risk factors that increase the rate of staple line leakage in patients undergoing primary sleeve gastrectomy for morbid obesity?,yes,yes,yes,yes,yes,yes
+25787073,Do preoperative serum C-reactive protein levels predict the definitive pathological stage in patients with clinically localized prostate cancer?,no,maybe,no,no,yes,yes
+8199520,Are physicians meeting the needs of family caregivers of the frail elderly?,no,maybe,maybe,maybe,no,yes
+17559449,Are sugars-free medicines more erosive than sugars-containing medicines?,no,maybe,maybe,maybe,yes,yes
+21558951,Are there effects of intrauterine cocaine exposure on delinquency during early adolescence?,no,yes,maybe,maybe,yes,yes
+25588461,Can transcranial direct current stimulation be useful in differentiating unresponsive wakefulness syndrome from minimally conscious state patients?,yes,maybe,maybe,maybe,yes,yes
+10759659,The nurse cystoscopist: a feasible option?,yes,maybe,maybe,maybe,yes,yes
+27884344,Do resident's leadership skills relate to ratings of technical skill?,yes,maybe,maybe,maybe,yes,yes
+21951591,Motor performance in chronic low back pain: is there an influence of pain-related cognitions?,yes,yes,yes,yes,yes,yes
+16678696,Continuity of care experience of residents in an academic vascular department: are trainees learning complete surgical care?,no,maybe,maybe,maybe,yes,yes
+18667100,Do risk factors for suicidal behavior differ by affective disorder polarity?,no,maybe,no,maybe,yes,yes
+17610439,Do hospitals provide lower quality care on weekends?,yes,maybe,maybe,maybe,no,yes
+25957366,Prompting Primary Care Providers about Increased Patient Risk As a Result of Family History: Does It Work?,no,maybe,maybe,maybe,yes,yes
+23234860,Delays in time to primary treatment after a diagnosis of breast cancer: does it impact survival?,no,yes,no,no,yes,yes
+19142546,Does quantitative left ventricular regional wall motion change after fibrous tissue resection in endomyocardial fibrosis?,no,maybe,no,no,yes,yes
+26686513,Cycloplegic autorefraction in young adults: is it mandatory?,maybe,maybe,maybe,maybe,no,yes
+26348845,Pap smears with glandular cell abnormalities: Are they detected by rapid prescreening?,yes,maybe,maybe,maybe,no,yes
+8521557,The insertion allele of the ACE gene I/D polymorphism. A candidate gene for insulin resistance?,no,maybe,maybe,yes,yes,yes
+27288618,Is inhaled prophylactic heparin useful for prevention and Management of Pneumonia in ventilated ICU patients?,no,maybe,no,no,no,yes
+23972333,Has the prevalence of health care services use increased over the last decade (2001-2009) in elderly people?,yes,maybe,yes,yes,yes,yes
+25481573,Processing fluency effects: can the content and presentation of participant information sheets influence recruitment and participation for an antenatal intervention?,yes,yes,maybe,maybe,yes,yes
+11079675,Pulmonary valve replacement in adults late after repair of tetralogy of fallot: are we operating too late?,yes,maybe,maybe,maybe,yes,yes
+22211919,"Actinobaculum schaalii, a cause of urinary tract infections in children?",maybe,maybe,yes,yes,yes,yes
+23506394,"Malnutrition, a new inducer for arterial calcification in hemodialysis patients?",yes,maybe,maybe,yes,yes,yes
+23177368,Does immediate breast reconstruction compromise the delivery of adjuvant chemotherapy?,no,maybe,no,no,no,yes
+15065192,Three-dimensional ultrasound-validated large-core needle biopsy: is it a reliable method for the histological assessment of breast lesions?,yes,maybe,yes,yes,yes,yes
+14976655,Delayed peripheral facial palsy in the stapes surgery: can it be prevented?,yes,maybe,maybe,maybe,yes,yes
+18086459,Long-term significance of postictal psychotic episodes II. Are they predictive of interictal psychotic episodes?,yes,maybe,maybe,yes,yes,yes
+23571528,Sternal skin conductance: a reasonable surrogate for hot flash measurement?,no,maybe,maybe,maybe,yes,yes
+21900017,Does lung ischemia and reperfusion have an impact on coronary flow?,yes,yes,yes,yes,yes,yes
+25489696,Does radiotherapy of the primary rectal cancer affect prognosis after pelvic exenteration for recurrent rectal cancer?,yes,maybe,yes,yes,yes,yes
+1571683,Storage of vaccines in the community: weak link in the cold chain?,maybe,maybe,maybe,maybe,yes,yes
+14655021,Juvenile ankylosing spondylitis--is it the same disease as adult ankylosing spondylitis?,no,maybe,maybe,maybe,yes,yes
+23228527,Does music influence stress in mechanically ventilated patients?,no,maybe,no,maybe,yes,yes
+19156007,Can clinicians use the PHQ-9 to assess depression in people with vision loss?,yes,maybe,maybe,maybe,yes,yes
+20828836,Is discordance in TEOAE and AABR outcomes predictable in newborns?,yes,maybe,yes,yes,yes,yes
+22011946,Does a preoperative medically supervised weight loss program improve bariatric surgery outcomes?,no,yes,no,maybe,yes,yes
+22972546,Do approved doctors and medical referees in the UK agree when assessing a seafarer's fitness?,no,maybe,no,maybe,no,yes
+21979183,Does intra-abdominal desmoid disease affect patients with an ileal pouch differently than those with an ileorectal anastomosis?,no,maybe,maybe,maybe,yes,yes
+23264436,Follow-up of patients with new cardiovascular implantable electronic devices: are experts' recommendations implemented in routine clinical practice?,yes,maybe,maybe,maybe,yes,yes
+24946973,Is oncoplastic surgery a contraindication for accelerated partial breast radiation using the interstitial multicatheter brachytherapy method?,maybe,maybe,maybe,maybe,no,yes
+15995461,Do some U.S. states have higher/lower injury mortality rates than others?,yes,yes,yes,yes,yes,yes
+15388567,Are sports medicine journals relevant and applicable to practitioners and athletes?,no,yes,maybe,maybe,yes,yes
